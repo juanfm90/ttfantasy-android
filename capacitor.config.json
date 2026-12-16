@@ -2,7 +2,7 @@
   "appId": "com.juanfm90.ttfantasy",
   "appName": "Table Tenis Fantasy",
   "webDir": "www",
-  "backgroundColor": "#072820",
+  "backgroundColor": "#1b7a5a",
   "server": {
     "androidScheme": "https",
     "allowNavigation": [
@@ -10,7 +10,7 @@
     ]
   },
   "android": {
-    "backgroundColor": "#072820",
+    "backgroundColor": "#1b7a5a",
     "allowMixedContent": false
   }
 }
