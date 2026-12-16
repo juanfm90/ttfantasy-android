@@ -1,6 +1,6 @@
-# Table Tenis Fantasy · Android
+# Table Tennis Fantasy · Android
 
-App Android de [Table Tenis Fantasy](https://juanfm90.github.io/ttfantasy/). Es un envoltorio [Capacitor](https://capacitorjs.com) que abre la web en pantalla completa: lo que cambias en la web llega a la app sin reinstalar. La web vive en el repositorio `ttfantasy`.
+App Android de [Table Tennis Fantasy](https://juanfm90.github.io/ttfantasy/). Es un envoltorio [Capacitor](https://capacitorjs.com) que abre la web en pantalla completa: lo que cambias en la web llega a la app sin reinstalar. La web vive en el repositorio `ttfantasy`.
 
 ## Conseguir el APK
 1. Pestaña **Actions** de este repo → **Compilar APK** → último run → **Artifacts** → `ttfantasy-apk` (un .zip con `app-debug.apk`).
