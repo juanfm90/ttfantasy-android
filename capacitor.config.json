@@ -4,9 +4,10 @@
   "webDir": "www",
   "backgroundColor": "#072820",
   "server": {
-    "url": "https://juanfm90.github.io/ttfantasy/",
-    "errorPath": "error.html",
-    "androidScheme": "https"
+    "androidScheme": "https",
+    "allowNavigation": [
+      "juanfm90.github.io"
+    ]
   },
   "android": {
     "backgroundColor": "#072820",
