@@ -13,6 +13,14 @@
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:background">@null</item>
+        <!-- Barras del sistema oscuras como la cabecera de la web, con iconos claros -->
+        <item name="android:windowBackground">@color/fondoApp</item>
+        <item name="android:statusBarColor">@color/fondoApp</item>
+        <item name="android:navigationBarColor">@color/fondoApp</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
     </style>
 
 
