@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#072820">
-<title>Table Tenis Fantasy</title>
+<title>Table Tennis Fantasy</title>
 <style>
 /* Misma portada que la web (carga y acceso): fondo, mesa, título y posición, para que al abrirse la web no haya salto. */
 :root{--bg:#072820;--soft:#0f3a2d;--borde:#e9efe7;--fg:#f4f1e8;--acc:#FF8A2B;--gut:max(20px,env(safe-area-inset-left,0px))}
@@ -34,7 +34,7 @@ button{display:none;margin-top:14px;background:var(--acc);color:#1a0f00;border:0
 <main>
 <div class="hero">
   <div class="mesa" aria-hidden="true"><div class="carril"><i class="sombra"></i><i class="bola"></i></div></div>
-  <h1>Table Tenis Fantasy</h1>
+  <h1>Table Tennis Fantasy</h1>
   <p id="msg" role="status">Cargando…</p>
   <button id="reintentar" type="button">Reintentar</button>
 </div>
@@ -47,7 +47,7 @@ async function abrir() {
   document.body.classList.remove("sin"); msg.hidden = false; msg.textContent = "Cargando…";
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 10000);
   try { await fetch(WEB, { mode: "no-cors", cache: "no-cache", signal: ctl.signal }); clearTimeout(t); location.replace(WEB); }
-  catch (e) { clearTimeout(t); document.body.classList.add("sin"); msg.hidden = false; msg.textContent = "Sin conexión. Table Tenis Fantasy necesita internet para cargar tus datos."; }
+  catch (e) { clearTimeout(t); document.body.classList.add("sin"); msg.hidden = false; msg.textContent = "Sin conexión. Table Tennis Fantasy necesita internet para cargar tus datos."; }
 }
 btn.onclick = abrir; abrir();
 </script>
