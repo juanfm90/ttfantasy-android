@@ -1,0 +1,16 @@
+{
+  "name": "ttfantasy-android",
+  "version": "0.1.0",
+  "private": true,
+  "description": "App Android de Table Tenis Fantasy (envoltorio Capacitor de la web)",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "appId": "com.juanfm90.ttfantasy",
+  "appName": "Table Tenis Fantasy",
+  "webDir": "www",
+  "backgroundColor": "#072820",
+  "server": {
+    "url": "https://juanfm90.github.io/ttfantasy/",
+    "errorPath": "error.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#072820",
+    "allowMixedContent": false
+  }
+}
